@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/renga-security-quest.iml" filepath="$PROJECT_DIR$/.idea/renga-security-quest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/hakaton.iml" filepath="$PROJECT_DIR$/.idea/hakaton.iml" />
     </modules>
   </component>
 </project>

@@ -1,1 +1,0 @@
-# renga-security-quest
